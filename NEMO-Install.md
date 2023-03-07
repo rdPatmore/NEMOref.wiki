@@ -19,6 +19,15 @@ module load perftools-base
 
 3. Link arch file.
 <pre>
-cd NEMO/arch/
-ln -s arch-X86_ARCHER2-Cray.fcm 
+ln -s NEMOref/arch/arch-X86_ARCHER2-Cray.fcm NEMO/arch/arch-X86_ARCHER2-Cray.fcm
+</pre>
+
+4. Find NEMO/ext/FCM/lib/Fcm/Config.pm and ad -J flag as below.
+<pre>
+FC_MODSEARCH => '-J',                # FC flag, specify "module" path
+</pre>
+
+5. Copy case from NEMOref.
+<pre>
+cp -r NEMOref/cfgs/SOCHIC_ICE_48 NEMO/cfgs
 </pre>
