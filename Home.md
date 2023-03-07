@@ -1,4 +1,6 @@
 # NEMOref
+**THIS IS A WORK IN PROGRESS**
+
 A grouping of NEMO configurations. Configurations are currently associated with the SO-CHIC project. This wiki provides a guide for reproducing the configurations.
 
 ## SOCHIC ICE 48 
