@@ -1,6 +1,6 @@
 This page outlines the basic NEMO install for version 4.0.4. This is broadly based on a [guide](http://christopherbull.com.au/nemo4/nemo4-arc2-02/) written by Chris Bull. **Skip this step if NEMO is already installed**
 
-Before proceeding clone this repository to the location where NEMO will be run from.
+Before proceeding, clone this repository to the location where NEMO will be run from.
 
 1. Download NEMO. 
 
